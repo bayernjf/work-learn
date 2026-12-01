@@ -3,7 +3,7 @@
 ## 待办登记（标准）
 
 > 本段是本产品唯一活跃待办入口；详细背景见下方原有章节。完成一项改 `done` 并补 evidence。
-> 最近同步：2026-11-29
+> 最近同步：2026-12-01
 
 <!-- tier:todos v1 -->
 | id | title | status | priority | owner | next | evidence | updated |
@@ -16,6 +16,8 @@
 | WL-06 | refresh token 过期 / 吊销行为 | open | p2 | owner | 验证客户端静默重授权 | `handoff.md` OAuth 清单 | 2026-11-22 |
 | WL-07 | Web JSON 导出 / 导入人工试用 | open | p2 | owner | 登录后验证导出、导入与异常提示 | `handoff.md` | 2026-11-22 |
 <!-- /tier:todos -->
+
+> 2026-12-01 复核：分支 `dev` 与远端同步（`origin/dev..HEAD` = 0、`origin/main..HEAD` = 0），HEAD `e5843b7`（11-29，本地 stdio MCP 闭环记录）；产品级待办状态无变化。
 
 ## 2026-08-26 迭代（C1–C4：练习闭环 / 自适应出题 / Agent 浮层 / rc-hook）
 
