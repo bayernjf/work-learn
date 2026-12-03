@@ -1,4 +1,4 @@
-# Handoff
+# Handoff — work-learn
 
 ## 待办登记（标准）
 
@@ -13,10 +13,27 @@
 | WL-03 | Web JSON 导出 / 导入人工试用 | open | p2 | owner | 登录后验证导出、导入与异常提示 | `handoff.md` | 2026-12-03 |
 <!-- /tier:todos -->
 
+## 当前状态
+
+Tier 1 学习产品；`WL-01` 远程 MCP OAuth 为 prod blocker，`WL-02/03` 为 open。
+
+
+## 文档地图
+
+- 文档入口：`docs/README.md`。
+- 待办入口：本文件 `## 待办登记（标准）`。
+
+## 归档惯例
+
+- 最近 5 条变更保留在本文件；更早记录滚入 `docs/handoff-archive-YYYY-MM-DD.md`。
+- 归档文件冻结只读，不再追加新决策。
+
+
+> blocker 分层：`WL-01` = `prod`（远程 MCP OAuth 客户端矩阵，对外客户端能力；本地 stdio 已通）。
+
 > 2026-12-03 归档：原 `WL-02`～`WL-05` 四个逐客户端条目合并进 `WL-01` 客户端矩阵；原 `WL-06` refresh 行为保留为新 `WL-02`；原 `WL-07` Web 导出/导入保留为新 `WL-03`。原条目不再单独计数；本地 stdio MCP 已于 2026-11-29 验证，不需要 token。
 
 > 2026-12-01 复核：分支 `dev` 与远端同步（`origin/dev..HEAD` = 0、`origin/main..HEAD` = 0），HEAD `e5843b7`（11-29，本地 stdio MCP 闭环记录）；产品级待办状态无变化。
-
 ## 2026-08-26 迭代（C1–C4：练习闭环 / 自适应出题 / Agent 浮层 / rc-hook）
 
 全部实现并提交到 `dev`（未 push）。CI 在 `a275748` 修复 `noUncheckedIndexedAccess` 后转绿，PR #40 已合并并部署生产。
