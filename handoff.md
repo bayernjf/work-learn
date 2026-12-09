@@ -229,9 +229,9 @@ Agent 中调用 Skill
 3. **主动复用推送（in-app nudge）**：语料库在搜索词或选中 topic 时，顶部出现「相关已存表达」面板（`ReuseNudgePanel`，debounce 300ms 调 `/api/reuse/suggestions`），把存过的相似表达在浏览/检索时浮出。Companion 内的主动 nudge 表面（Agent 工作中浮层）**已落地（C3）**：检测前台 Agent（Claude / Cursor / Codex / 终端等）时弹出透明 always-on-top 浮层显示已存表达，默认关、托盘可开关。
 
 ### 本地预览提示
-- Web 默认 `pnpm --filter @work-learn/web dev --port 3101`；Vite proxy 把 `/api` 指向 `WORK_LEARN_API_TARGET`（默认 `http://localhost:3000`）。
+- Web 默认 `pnpm --filter @work-learn/web dev --port 3080`；Vite proxy 把 `/api` 指向 `WORK_LEARN_API_TARGET`（默认 `http://localhost:3081`）。
 - **API 运行在 Node 20+ 即可**：Supabase JS 的 realtime 客户端原本需要原生 WebSocket（Node 22+ 才有），但 API 从不使用实时订阅，已在 `apps/api/src/lib/supabase.ts` 用 `ws` 做 polyfill（仅当 `globalThis.WebSocket` 缺失时挂上，Node 22+ 走原生）。仓库根 `.node-version` / `.nvmrc` 钉到 `20.20.2`，进入任意子目录 `fnm` 自动切到 Node 20。
-- 启动示例：`cd apps/api && SUPABASE_URL=… SUPABASE_ANON_KEY=… SUPABASE_SERVICE_ROLE_KEY=… PORT=3100 pnpm dev`
+- 启动示例：`cd apps/api && SUPABASE_URL=… SUPABASE_ANON_KEY=… SUPABASE_SERVICE_ROLE_KEY=… PORT=3081 pnpm dev`
 - 注：`shared-schema` 的 `exports` 直接指向 `src/index.ts`（源码），tsx/Vite 均用源码，无需先 build；其 `tsc` 脚本仅类型检查，`generatePracticeFromItems` 在 `noUncheckedIndexedAccess` 下有预存类型告警，esbuild 运行时不校验，不影响功能。
 
 ## 需要后续确认的问题

@@ -65,8 +65,8 @@ export default defineConfig(({ mode }) => {
     plugins: [react(), serveInstallAssets()],
     define: { __AGENT_SKILL_DIRS__: JSON.stringify(readAgentSkillDirs()) },
     server: {
-      port: 5173,
-      proxy: { "/api": { target: env.WORK_LEARN_API_TARGET ?? "http://localhost:3000", changeOrigin: true } }
+      port: 3080,
+      proxy: { "/api": { target: env.WORK_LEARN_API_TARGET ?? "http://localhost:3081", changeOrigin: true } }
     }
   };
 });

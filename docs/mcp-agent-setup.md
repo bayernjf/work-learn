@@ -31,7 +31,7 @@ Authorization: Bearer <your-access-token>
 
 - 已把本仓库 clone 到本机。下文示例统一用 `/path/to/work-learn` 代指这个目录，照抄时替换成你自己的路径
 - 本机已安装 pnpm 和 Node 24（`engines` 锁定 24.x，见 [AGENTS.md](../AGENTS.md)）。本地 stdio MCP / CLI 走 `better-sqlite3`，原生模块按安装时所用 Node 编译，版本不对会报 `ERR_DLOPEN_FAILED`——换 Node 版本后重新 `pnpm install`
-- Hono API 可访问（默认 `http://localhost:3000`，部署后改为线上 URL）
+- Hono API 可访问（默认 `http://localhost:3081`，部署后改为线上 URL）
 - 已在 Web 端创建一个 personal access token
 
 `WORK_LEARN_ACCESS_TOKEN` 只接受 personal access token。也可以改用
@@ -99,7 +99,7 @@ Claude Desktop 是两个产品、两个配置文件，要分别指定。
   "args": ["--filter", "@work-learn/mcp-server", "exec", "tsx", "src/server.ts"],
   "cwd": "/path/to/work-learn",
   "env": {
-    "WORK_LEARN_API_URL": "http://localhost:3000",
+    "WORK_LEARN_API_URL": "http://localhost:3081",
     "WORK_LEARN_ACCESS_TOKEN": "<your Work Learn personal access token>"
   }
 }
@@ -112,7 +112,7 @@ Claude Desktop 是两个产品、两个配置文件，要分别指定。
   "command": "/path/to/work-learn/packages/mcp-server/node_modules/.bin/tsx",
   "args": ["/path/to/work-learn/packages/mcp-server/src/server.ts"],
   "env": {
-    "WORK_LEARN_API_URL": "http://localhost:3000",
+    "WORK_LEARN_API_URL": "http://localhost:3081",
     "WORK_LEARN_ACCESS_TOKEN": "<your Work Learn personal access token>"
   }
 }
@@ -131,7 +131,7 @@ Claude Desktop 是两个产品、两个配置文件，要分别指定。
       "args": ["--filter", "@work-learn/mcp-server", "exec", "tsx", "src/server.ts"],
       "cwd": "/path/to/work-learn",
       "env": {
-        "WORK_LEARN_API_URL": "http://localhost:3000",
+        "WORK_LEARN_API_URL": "http://localhost:3081",
         "WORK_LEARN_ACCESS_TOKEN": "<your Work Learn personal access token>"
       }
     }
@@ -169,7 +169,7 @@ Claude Desktop 是两个产品、两个配置文件，要分别指定。
 [mcp_servers.work-learn]
 command = "/path/to/work-learn/packages/mcp-server/node_modules/.bin/tsx"
 args = ["/path/to/work-learn/packages/mcp-server/src/server.ts"]
-env = { WORK_LEARN_API_URL = "http://localhost:3000", WORK_LEARN_ACCESS_TOKEN = "<your Work Learn personal access token>" }
+env = { WORK_LEARN_API_URL = "http://localhost:3081", WORK_LEARN_ACCESS_TOKEN = "<your Work Learn personal access token>" }
 ```
 
 ## Hermes / OpenClaw / OpenCode / Pi
