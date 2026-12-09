@@ -28,7 +28,7 @@ const hasToken =
 const server = new McpServer({ name: "work-learn", version: "0.1.0" });
 
 if (hasToken) {
-  const apiUrl = process.env.WORK_LEARN_API_URL ?? "http://localhost:3000";
+  const apiUrl = process.env.WORK_LEARN_API_URL ?? "http://localhost:3081";
   const accessToken = readAccessToken(process.env);
   registerTools(server, createHttpContext({ apiUrl, accessToken }));
 } else {

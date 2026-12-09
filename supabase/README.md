@@ -18,7 +18,7 @@ For the Vite app, copy the project URL and anon/publishable key into `apps/web/.
 ```env
 VITE_SUPABASE_URL=https://<project-ref>.supabase.co
 VITE_SUPABASE_ANON_KEY=<publishable-or-anon-key>
-VITE_WORK_LEARN_API_URL=http://localhost:3000
+VITE_WORK_LEARN_API_URL=http://localhost:3081
 ```
 
 `VITE_WORK_LEARN_API_URL` is for local development only. It gets inlined into the

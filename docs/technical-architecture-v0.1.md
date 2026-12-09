@@ -58,7 +58,7 @@ pnpm dev:api
 pnpm dev:web
 ```
 
-API 默认运行在 `http://localhost:3000`，Web 默认运行在 `http://localhost:5173`。
+API 默认运行在 `http://localhost:3081`，Web 默认运行在 `http://localhost:3080`。
 
 ## 5. 明确不做
 

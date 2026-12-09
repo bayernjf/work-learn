@@ -149,7 +149,7 @@ learn export --from 2026-08-01 --to 2026-08-23
 
 ```env
 # 可选：只有想走云端时才需要这两项
-WORK_LEARN_API_URL=http://localhost:3000
+WORK_LEARN_API_URL=http://localhost:3081
 WORK_LEARN_ACCESS_TOKEN=<your Work Learn personal access token>
 ```
 
@@ -223,7 +223,7 @@ Claude Desktop 的本地配置示例（本地优先，无需 env）：
       "args": ["--filter", "@work-learn/mcp-server", "dev"],
       "cwd": "/absolute/path/to/work-learn",
       "env": {
-        "WORK_LEARN_API_URL": "http://localhost:3000",
+        "WORK_LEARN_API_URL": "http://localhost:3081",
         "WORK_LEARN_ACCESS_TOKEN": "<your Work Learn personal access token>"
       }
     }
