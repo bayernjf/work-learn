@@ -3,7 +3,7 @@
 ## 待办登记（标准）
 
 > 本段是本产品唯一活跃待办入口；详细背景见下方原有章节。完成一项改 `done` 并补 evidence。
-> 最近同步：2026-12-03
+> 最近同步：2026-12-24
 
 <!-- tier:todos v1 -->
 | id | title | status | priority | owner | next | evidence | updated |
@@ -16,6 +16,8 @@
 ## 当前状态
 
 Tier 1 学习产品；`WL-01` 远程 MCP OAuth 为 prod blocker，`WL-02/03` 为 open。
+
+> 2026-12-24 **T1-13 下一步（记录，尚未开工）**：按 `bayjf/docs/tier1/handoff.md`，`work-learn` 可立即开始**本地 stdio MCP dog food**（2026-11-29 已通、无需 token）；`WL-01` 远程 HTTP + OAuth 客户端矩阵为 prod blocker，`WL-02`、`WL-03` 为 p2 open，不挡本地 dog food。
 
 
 ## 文档地图
